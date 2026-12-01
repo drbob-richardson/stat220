@@ -20,7 +20,7 @@ of error, power, confidence intervals, and the assumptions all of it rests on.
 - **Slides:** [Unit_01_Inference.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_01_Inference.pdf)
 - **Code companion:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit01_Inference.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit01_Inference.ipynb)
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit01_Inference.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit01_Inference.ipynb)
-- **Practice:** [Practice_Inference.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Inference.pdf)
+- **Practice:** [Practice_Unit01_Inference.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit01_Inference.pdf)
 
 ## Unit 2: A Map of Models
 
@@ -32,7 +32,7 @@ than another.
 - **Slides:** [Unit_02_A_Map_of_Models.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_02_A_Map_of_Models.pdf)
 - **Code companion:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit02_Map_of_Models.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit02_Map_of_Models.ipynb)
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit02_Map_of_Models.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit02_Map_of_Models.ipynb)
-- **Practice:** [Practice_Models.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Models.pdf)
+- **Practice:** [Practice_Unit02_Models.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit02_Models.pdf)
 
 ## Unit 3: Linear Regression
 
@@ -43,7 +43,7 @@ interactions, and what happens to a coefficient when another variable joins the 
 - **Slides:** [Unit_03_Linear_Regression.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_03_Linear_Regression.pdf)
 - **Code companion:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit03_Regression.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit03_Regression.ipynb)
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit03_Regression.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit03_Regression.ipynb)
-- **Practice:** [Practice_Regression.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Regression.pdf)
+- **Practice:** [Practice_Unit03_Regression.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit03_Regression.pdf)
 
 ## Unit 4: Prediction and Choosing Predictors
 
@@ -56,7 +56,7 @@ belong.
 - **Slides:** [Unit_04_Prediction_and_Choosing_Predictors.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_04_Prediction_and_Choosing_Predictors.pdf)
 - **Code companion:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit04_Prediction.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit04_Prediction.ipynb)
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit04_Prediction.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit04_Prediction.ipynb)
-- **Practice:** [Practice_Prediction.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Prediction.pdf)
+- **Practice:** [Practice_Unit04_Prediction.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit04_Prediction.pdf)
 
 ## Unit 5: When a Line Is Not Enough
 
@@ -68,7 +68,7 @@ worth adding to a regression.
 - **Slides:** [Unit_05_When_a_Line_Is_Not_Enough.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_05_When_a_Line_Is_Not_Enough.pdf)
 - **Code companion:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit05_When_a_Line_Is_Not_Enough.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit05_When_a_Line_Is_Not_Enough.ipynb)
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit05_When_a_Line_Is_Not_Enough.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit05_When_a_Line_Is_Not_Enough.ipynb)
-- **Practice:** [Practice_Trees.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Trees.pdf)
+- **Practice:** [Practice_Unit05_Trees.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit05_Trees.pdf)
 
 ## Unit 6: Inference Without a Formula
 
@@ -81,7 +81,7 @@ all, including quantities no formula covers.
 - **Slides:** [Unit_06_Inference_Without_a_Formula.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_06_Inference_Without_a_Formula.pdf)
 - **Code companion:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit06_Inference_Without_a_Formula.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit06_Inference_Without_a_Formula.ipynb)
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit06_Inference_Without_a_Formula.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit06_Inference_Without_a_Formula.ipynb)
-- **Practice:** [Practice_Resampling.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Resampling.pdf)
+- **Practice:** [Practice_Unit06_Resampling.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit06_Resampling.pdf)
 
 ## Unit 7: Probability
 
@@ -93,7 +93,7 @@ conditional expectation, and where the square root of n comes from.
 
 - **Slides:** [Unit_07_Probability.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_07_Probability.pdf)
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit07_Probability.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit07_Probability.ipynb)
-- **Practice:** [Practice_Probability.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Probability.pdf)
+- **Practice:** [Practice_Unit07_Probability.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit07_Probability.pdf)
 
 ## Unit 8: Probability as a Model
 
@@ -107,7 +107,7 @@ that arrives as a whole distribution rather than a single number.
 - **Slides:** [Unit_08_Probability_as_a_Model.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_08_Probability_as_a_Model.pdf)
 - **Code companion:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit08_Probability_as_a_Model.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit08_Probability_as_a_Model.ipynb)
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit08_Probability_as_a_Model.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit08_Probability_as_a_Model.ipynb)
-- **Practice:** [Practice_Probability_Models.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Probability_Models.pdf)
+- **Practice:** [Practice_Unit08_Probability_Models.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit08_Probability_Models.pdf)
 
 ## Unit 9: Models with a Distribution and Predictors
 
@@ -120,7 +120,7 @@ and overdispersion, and the pattern these share as generalized linear models.
 - **Slides:** [Unit_09_Models_with_a_Distribution_and_Predictors.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_09_Models_with_a_Distribution_and_Predictors.pdf)
 - **Code companion:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit09_Models_with_a_Distribution_and_Predictors.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit09_Models_with_a_Distribution_and_Predictors.ipynb)
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit09_Models_with_a_Distribution_and_Predictors.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit09_Models_with_a_Distribution_and_Predictors.ipynb)
-- **Practice:** [Practice_Logistic_and_Poisson.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Logistic_and_Poisson.pdf)
+- **Practice:** [Practice_Unit09_Logistic_and_Poisson.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit09_Logistic_and_Poisson.pdf)
 
 ## Midterm practice
 
