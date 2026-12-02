@@ -122,6 +122,15 @@ and overdispersion, and the pattern these share as generalized linear models.
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit09_Models_with_a_Distribution_and_Predictors.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit09_Models_with_a_Distribution_and_Predictors.ipynb)
 - **Practice:** [Practice_Unit09_Logistic_and_Poisson.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit09_Logistic_and_Poisson.pdf)
 
+## Unit 10: Bayesian Reasoning
+
+Updating what we believe as data arrive. Priors, likelihoods and posteriors for a
+rate, credible intervals, naive Bayes for predicting a class from count tables, and
+Bayesian regression with a prior from an expert or from earlier data.
+
+- **Slides:** [Unit_10_Bayesian_Reasoning.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_10_Bayesian_Reasoning.pdf)
+- **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit10_Bayesian_Reasoning.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit10_Bayesian_Reasoning.ipynb)
+
 ## Midterm practice
 
 A full practice midterm in the same shape as the real one: 20 multiple-choice
