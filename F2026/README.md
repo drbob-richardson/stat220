@@ -129,7 +129,9 @@ rate, credible intervals, naive Bayes for predicting a class from count tables, 
 Bayesian regression with a prior from an expert or from earlier data.
 
 - **Slides:** [Unit_10_Bayesian_Reasoning.pdf](https://drbob-richardson.github.io/stat220/F2026/Slides/Unit_10_Bayesian_Reasoning.pdf)
+- **Code companion:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit10_Bayesian_Reasoning.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Notebooks/Code_Unit10_Bayesian_Reasoning.ipynb)
 - **Homework:** [open in Colab](https://colab.research.google.com/github/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit10_Bayesian_Reasoning.ipynb) or [view and download](https://github.com/drbob-richardson/stat220/blob/main/F2026/Homework/Stat_220_HW_Unit10_Bayesian_Reasoning.ipynb)
+- **Practice:** [Practice_Unit10_Bayes.pdf](https://drbob-richardson.github.io/stat220/F2026/Practice/Practice_Unit10_Bayes.pdf)
 
 ## Midterm practice
 
