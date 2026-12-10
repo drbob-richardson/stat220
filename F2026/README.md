@@ -169,6 +169,16 @@ The notebook loads the data over the web, so in Colab there is nothing to
 download. Open in Colab, then **File > Save a copy in Drive** before you start
 typing, or your work will not be saved.
 
+## Final exam practice
+
+A practice version of the multiple-choice final: 35 questions on Units 6 through 10,
+in the same shape as the real one. The key has the answer and a short explanation
+for every question. The formula sheet lists what you are expected to know.
+
+- **The practice exam:** [Stat_220_Final_Practice.pdf](https://drbob-richardson.github.io/stat220/F2026/Final/Stat_220_Final_Practice.pdf)
+- **The answer key:** [Stat_220_Final_Practice_Key.pdf](https://drbob-richardson.github.io/stat220/F2026/Final/Stat_220_Final_Practice_Key.pdf)
+- **The formula sheet:** [Stat_220_Final_Formula_Sheet.pdf](https://drbob-richardson.github.io/stat220/F2026/Final/Stat_220_Final_Formula_Sheet.pdf)
+
 ## Opening a notebook
 
 Two ways, and they produce the same file:
