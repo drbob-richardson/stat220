@@ -173,11 +173,11 @@ typing, or your work will not be saved.
 
 A practice version of the multiple-choice final: 35 questions on Units 6 through 10,
 in the same shape as the real one. The key has the answer and a short explanation
-for every question. The formula sheet lists what you are expected to know.
+for every question. The study sheet lists what you are expected to know; it is for studying and is not allowed in the exam.
 
 - **The practice exam:** [Stat_220_Final_Practice.pdf](https://drbob-richardson.github.io/stat220/F2026/Final/Stat_220_Final_Practice.pdf)
 - **The answer key:** [Stat_220_Final_Practice_Key.pdf](https://drbob-richardson.github.io/stat220/F2026/Final/Stat_220_Final_Practice_Key.pdf)
-- **The formula sheet:** [Stat_220_Final_Formula_Sheet.pdf](https://drbob-richardson.github.io/stat220/F2026/Final/Stat_220_Final_Formula_Sheet.pdf)
+- **The study sheet:** [Stat_220_Final_Formula_Sheet.pdf](https://drbob-richardson.github.io/stat220/F2026/Final/Stat_220_Final_Formula_Sheet.pdf)
 
 ## Opening a notebook
 
